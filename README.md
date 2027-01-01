@@ -3,7 +3,7 @@
 
 This build takes the macOS agent harness to **Jdive v2: a full AI agent automation
 harness**. 20 feature areas, a capability-based security model, markdown + local
-charts, a Transparent glass theme — and, since v2.1, **Jdive's original design
+charts, a Transparent glass theme and, since v2.1, **Jdive's original design
 is back**: the old page (v1 CSS, v1 24-grid icons, compact sizes) and the old
 notch, with its pill reduced to **Record** and **Stop**.
 
@@ -11,19 +11,6 @@ notch, with its pill reduced to **Record** and **Stop**.
 > package layout, port, data folder, design tokens, icons, markdown + streaming,
 > the notch spec, the native Swift bar, and the verification table).
 
-## Design: the old look, the new engine
-
-* `tools_dev/build_old_page.py` rebuilds the page from v1's `app.py` and
-  `tools_dev/apply_old_page.py` splices it in — the CSS, the markup and the JS
-  are v1's, untouched, and the v2 features are layered on top.
-* `tools_dev/build_old_notch.py` does the same for `platforms/macos/notch.py`.
-* `tools_dev/verify_old_design.py` diffs the computed style of 21 elements + 14
-  CSS variables against a fresh v1 instance: **0 differences**, except the two
-  documented ones (`--dim3/--dim4` raised to AA, the toast's 8 px icon gap).
-* `JDIVE_NOTCH_X` / `JDIVE_NOTCH_Y` park the notch somewhere else (a second
-  display, or off the centre when another app owns the notch spot).
-* `python3 tools_dev/verify_all.py --v1 http://127.0.0.1:8902` runs every check
-  in one go (9 suites) and prints one table.
 
 ### The notch: Record, Stop, Expand — and the way back
 
