@@ -1,5 +1,5 @@
 # Jdive v2 — Full + Test + Development files
-[![How it works](https://www.gitskins.com/api/badge/diagram?repo=aycodewith-tech/jmak5-1)](https://www.gitskins.com/aycodewith-tech/jmak5-1)
+[![How it works](https://www.gitskins.com/api/badge/diagram?repo=aycodewith-tech/jdive2)](https://www.gitskins.com/aycodewith-tech/jdive2)
 
 This build takes the macOS agent harness to **Jdive v2: a full AI agent automation
 harness**. 20 feature areas, a capability-based security model, markdown + local
